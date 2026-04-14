@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Stored XSS Demo</title>
+
+<link rel="stylesheet"href="style.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+
+🛡 XSS Cyber Lab
+
+</div>
+
+<div class="nav-links">
+
+<a href="project.html" class="active">🏠 Home</a>
+
+<a href="attack.html">
+⚠ Reflected XSS
+</a>
+
+<a href="secure.html">
+🛡 Secure
+</a>
+
+<a href="storage.html">
+💣 Stored XSS
+</a>
+
+<a href="dashboard.html">
+📊 Dashboard
+</a>
+
+</div>
+
+</nav>
+
+
+<div class="container">
+
+<h2>💣 Stored XSS Demo</h2>
+
+<div class="card">
+<p>
+Enter a comment to simulate
+stored XSS attack behavior.
+
+</p>
+
+<input
+type="text" 
+id="storageInput"
+placeholder="Enter comment">
+
+<button onclick="saveComment()">
+save comment
+</button>
+
+<h3>Saved Comments:</h3>
+
+<div class="output"
+id="storageOutput">
+
+
+
+<p id="warningMessage"
+style="margin-top:10px;
+font-weight:bold;">
+</p>
+</div>
+<h3>
+
+📊 Attack Attempts:
+<span id="attackCount">0</span>
+
+</h3>
+</div>
+</div>
+<script src="script.js"></script>
+<footer>
+<p>🛡 XSS Attack & Defense Lab Project</p>
+
+<p>
+Developed by: <b>Rakurthi Sree Asha Chandrika</b>
+</p>
+
+
+<div class="footer-links">
+
+<a href="project.html">Home</a>
+
+<a href="attack.html">Reflected XSS</a>
+
+<a href="secure.html">Secure</a>
+
+<a href="storage.html">Stored</a>
+
+<a href="dashboard.html">Dashboard</a>
+
+</div>
+
+<p>
+
+© 2026 web development project
+
+</p>
+
+</footer>
+</body>
+
+</html>

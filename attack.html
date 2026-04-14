@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Reflected XSS Demo</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+
+<nav class="navbar">
+
+<div class="logo">
+
+🛡 XSS Cyber Lab
+
+</div>
+
+<div class="nav-links">
+
+<a href="project.html" class="active">🏠 Home</a>
+
+<a href="attack.html">
+⚠ Reflected XSS
+</a>
+
+<a href="secure.html">
+🛡 Secure
+</a>
+
+<a href="storage.html">
+💣 Stored XSS
+</a>
+
+<a href="dashboard.html">
+📊 Dashboard
+</a>
+
+</div>
+
+</nav>
+
+<div class="container">
+
+<h2>⚠ Reflected XSS Demo</h2>
+
+<div class="card">
+
+<p>
+
+Enter input below to simulate
+a reflected XSS attack.
+
+</p>
+
+<input
+type="text"
+id="attackInput"
+placeholder="Enter message">
+
+<button onclick="showAttack()">
+
+Submit
+
+</button>
+
+
+<div class="output"
+id="attackOutput">
+
+Output will appear here
+
+</div>
+
+<p>
+
+Try example payload:
+
+</p>
+
+<div class="card">
+
+&lt;script&gt;alert('XSS')&lt;/script&gt;
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+
+<footer>
+
+<p>🛡 XSS Attack & Defense Lab Project</p>
+
+<p>
+Developed by: <b>Rakurthi Sree Asha Chandrika</b>
+</p>
+
+
+<div class="footer-links">
+
+<a href="project.html">Home</a>
+
+<a href="attack.html" class="active">
+⚠ Reflected XSS
+</a>
+
+<a href="secure.html">Secure</a>
+
+<a href="storage.html">Stored</a>
+
+<a href="dashboard.html">Dashboard</a>
+
+</div>
+
+<p>
+
+© 2026 web development project
+
+</p>
+
+</footer>
+
+</body>
+
+</html>

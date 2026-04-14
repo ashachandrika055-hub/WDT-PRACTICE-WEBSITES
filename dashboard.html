@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Attack Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* Dashboard Input Section */
+
+.log-input {
+
+margin-top: 20px;
+
+}
+
+/* Log Items */
+
+.log-item {
+
+border-bottom: 1px solid #00ff00;
+
+padding: 8px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+
+🛡 XSS Cyber Lab
+
+</div>
+
+<div class="nav-links">
+
+<a href="project.html" class="active">🏠 Home</a>
+
+<a href="attack.html">
+⚠ Reflected XSS
+</a>
+
+<a href="secure.html">
+🛡 Secure
+</a>
+
+<a href="storage.html">
+💣 Stored XSS
+</a>
+
+<a href="dashboard.html">
+📊 Dashboard
+</a>
+
+</div>
+
+</nav>
+
+
+<div class="container">
+
+<h2>📊 Attack Detection Dashboard</h2>
+
+<div class="card">
+
+<h3>Enter Suspicious Input</h3>
+
+<div class="log-input">
+
+<input
+type="text"
+id="logInput"
+placeholder="Enter simulated attack">
+
+<button onclick="addLog()">
+
+Add Log
+
+</button>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h3>Recent Attack Logs</h3>
+
+<div class="output"
+id="logOutput">
+
+<!-- Logs appear here -->
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h3>System Status</h3>
+
+<ul>
+
+<li>✔ Firewall Active</li>
+
+<li>✔ Input Monitoring Enabled</li>
+
+<li>✔ Threat Detection Running</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<script>
+
+/* Add logs dynamically */
+
+function addLog() {
+
+let input =
+document.getElementById("logInput").value;
+
+if(input !== "") {
+
+let output =
+document.getElementById("logOutput");
+
+let newLog =
+document.createElement("div");
+
+newLog.className = "log-item";
+
+newLog.innerText = input;
+
+output.appendChild(newLog);
+
+document.getElementById("logInput").value = "";
+
+}
+
+}
+
+</script>
+<script src="js/script.js"></script>
+<footer>
+
+<p>🛡 XSS Attack & Defense Lab Project</p>
+
+<p>
+Developed by: <b>Rakurthi Sree Asha Chandrika</b>
+</p>
+
+
+<div class="footer-links">
+
+<a href="project.html">Home</a>
+
+<a href="attack.html">Reflected XSS</a>
+
+<a href="secure.html">Secure</a>
+
+<a href="storage.html">Stored</a>
+
+<a href="dashboard.html">Dashboard</a>
+
+</div>
+
+<p>
+
+© 2026 web development project
+
+</p>
+
+</footer>
+
+</body>
+
+</html>
